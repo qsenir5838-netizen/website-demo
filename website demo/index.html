@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AURELIUS — 1898年創業のラグジュアリーウォッチ＆ジュエリーブランド。永遠の美を追求した至高のコレクション。">
+  <title>AURELIUS | Crafted for Eternity</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <nav class="nav__inner">
+      <ul class="nav__links nav__links--left">
+        <li><a href="#collections" class="nav__link">Collections</a></li>
+        <li><a href="#craftsmanship" class="nav__link">Craftsmanship</a></li>
+      </ul>
+
+      <a href="#hero" class="nav__logo" aria-label="AURELIUS Home">
+        <span class="nav__logo-text">AURELIUS</span>
+        <span class="nav__logo-sub">Luxury Watches & Jewelry</span>
+      </a>
+
+      <ul class="nav__links nav__links--right">
+        <li><a href="#story" class="nav__link">Heritage</a></li>
+        <li><a href="#contact" class="nav__link">Boutiques</a></li>
+      </ul>
+
+      <!-- Mobile hamburger -->
+      <button class="nav__hamburger" id="nav-hamburger" aria-label="メニューを開く" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="nav__mobile-menu" id="mobile-menu">
+      <ul class="nav__mobile-links">
+        <li><a href="#collections" class="nav__mobile-link">Collections</a></li>
+        <li><a href="#craftsmanship" class="nav__mobile-link">Craftsmanship</a></li>
+        <li><a href="#story" class="nav__mobile-link">Heritage</a></li>
+        <li><a href="#contact" class="nav__mobile-link">Boutiques</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Hero Section ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Est. 1898 — Geneva, Switzerland</p>
+      <h1 class="hero__title">Crafted for<br><em>Eternity</em></h1>
+      <p class="hero__subtitle-ja">永遠のために、創られる。</p>
+      <p class="hero__subtitle">
+        時を超える芸術と、妥協なき精密さの融合。<br>
+        一つひとつが、受け継がれる遺産。
+      </p>
+      <a href="#collections" class="hero__cta">
+        Discover Collection
+        <span class="hero__cta-arrow">&rarr;</span>
+      </a>
+    </div>
+    <div class="hero__image-wrapper">
+      <img src="images/hero-watch.png" alt="AURELIUS Seraphim Gold Tourbillon — ゴールドケースにブラックダイアル" class="hero__image">
+      <div class="hero__image-glow"></div>
+    </div>
+  </section>
+
+  <!-- ===== Collection Section ===== -->
+  <section class="collection" id="collections">
+    <div class="collection__header fade-in">
+      <p class="section-eyebrow">The Obsidian Collection</p>
+      <h2 class="section-title">Masterpieces of Light & Shadow</h2>
+      <p class="section-subtitle-ja">光と影の傑作たち</p>
+    </div>
+
+    <div class="collection__grid">
+      <article class="collection__card fade-in">
+        <div class="collection__card-image-wrapper">
+          <img src="images/hero-watch.png" alt="Seraphim Gold Tourbillon" class="collection__card-image" loading="lazy">
+        </div>
+        <div class="collection__card-info">
+          <h3 class="collection__card-name">Seraphim Gold Tourbillon</h3>
+          <p class="collection__card-name-ja">セラフィム ゴールド トゥールビヨン</p>
+          <p class="collection__card-price">¥3,500,000</p>
+        </div>
+      </article>
+
+      <article class="collection__card fade-in">
+        <div class="collection__card-image-wrapper">
+          <img src="images/product-necklace.png" alt="Luna Diamond Pendant" class="collection__card-image"
+            loading="lazy">
+        </div>
+        <div class="collection__card-info">
+          <h3 class="collection__card-name">Luna Diamond Pendant</h3>
+          <p class="collection__card-name-ja">ルナ ダイヤモンド ペンダント</p>
+          <p class="collection__card-price">¥2,400,000</p>
+        </div>
+      </article>
+
+      <article class="collection__card fade-in">
+        <div class="collection__card-image-wrapper">
+          <img src="images/product-cufflinks.png" alt="Onyx Gold Cufflinks" class="collection__card-image"
+            loading="lazy">
+        </div>
+        <div class="collection__card-info">
+          <h3 class="collection__card-name">Onyx Gold Cufflinks</h3>
+          <p class="collection__card-name-ja">オニキス ゴールド カフリンクス</p>
+          <p class="collection__card-price">¥580,000</p>
+        </div>
+      </article>
+
+      <article class="collection__card fade-in">
+        <div class="collection__card-image-wrapper">
+          <img src="images/product-bracelet.png" alt="Celestial Diamond Bracelet" class="collection__card-image"
+            loading="lazy">
+        </div>
+        <div class="collection__card-info">
+          <h3 class="collection__card-name">Celestial Diamond Bracelet</h3>
+          <p class="collection__card-name-ja">セレスティアル ダイヤモンド ブレスレット</p>
+          <p class="collection__card-price">¥2,750,000</p>
+        </div>
+      </article>
+
+      <article class="collection__card fade-in">
+        <div class="collection__card-image-wrapper">
+          <img src="images/product-watch-silver.png" alt="Ethereal Silver Dress Watch" class="collection__card-image"
+            loading="lazy">
+        </div>
+        <div class="collection__card-info">
+          <h3 class="collection__card-name">Ethereal Silver Dress Watch</h3>
+          <p class="collection__card-name-ja">エセリアル シルバー ドレスウォッチ</p>
+          <p class="collection__card-price">¥1,980,000</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== Craftsmanship Section ===== -->
+  <section class="craft" id="craftsmanship">
+    <div class="craft__image-wrapper fade-in">
+      <img src="images/craftsmanship.png" alt="マスターウォッチメーカーがムーブメントを組み立てている" class="craft__image" loading="lazy">
+    </div>
+    <div class="craft__content fade-in">
+      <p class="section-eyebrow">The Art of Time</p>
+      <h2 class="section-title">A Century of<br>Craftsmanship</h2>
+      <p class="section-subtitle-ja">一世紀にわたる匠の技</p>
+      <p class="craft__text">
+        AURELIUSのすべてのタイムピースは、一世紀を超える時計製造の
+        叡智の結晶です。私たちの職人は、一つひとつの作品に数百時間を
+        捧げ、すべての部品を完璧に仕上げます。
+      </p>
+      <p class="craft__text">
+        ダイヤルに施される繊細なギヨシェ模様から、自社製ムーブメントの
+        精緻な組み立てまで——細部こそが、AURELIUSの真髄です。
+      </p>
+      <a href="#" class="craft__link">
+        Explore Our Ateliers
+        <span class="craft__link-arrow">&rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== Heritage / Brand Values ===== -->
+  <section class="heritage" id="story">
+    <div class="heritage__header fade-in">
+      <p class="section-eyebrow">Our Heritage</p>
+      <h2 class="section-title">Three Pillars of Excellence</h2>
+      <p class="section-subtitle-ja">卓越の三つの柱</p>
+    </div>
+
+    <div class="heritage__grid">
+      <div class="heritage__card fade-in">
+        <div class="heritage__icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+            <path d="M24 4L4 18L24 44L44 18L24 4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+            <path d="M4 18H44" stroke="currentColor" stroke-width="1.5" />
+            <path d="M14 4L9 18L24 44L39 18L34 4" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <h3 class="heritage__card-title">Timeless Design</h3>
+        <p class="heritage__card-title-ja">時を超えるデザイン</p>
+        <p class="heritage__card-text">
+          流行に左右されることなく、永遠に美しくあり続ける
+          ——それがAURELIUSの美学です。
+        </p>
+      </div>
+
+      <div class="heritage__card fade-in">
+        <div class="heritage__icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+            <circle cx="24" cy="24" r="8" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" />
+            <line x1="24" y1="2" x2="24" y2="8" stroke="currentColor" stroke-width="1.5" />
+            <line x1="24" y1="40" x2="24" y2="46" stroke="currentColor" stroke-width="1.5" />
+            <line x1="2" y1="24" x2="8" y2="24" stroke="currentColor" stroke-width="1.5" />
+            <line x1="40" y1="24" x2="46" y2="24" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </div>
+        <h3 class="heritage__card-title">Precision Engineering</h3>
+        <p class="heritage__card-title-ja">精密なるエンジニアリング</p>
+        <p class="heritage__card-text">
+          スイス製ムーブメントを精密に組み上げ、
+          最も厳格な時計学的基準を満たします。
+        </p>
+      </div>
+
+      <div class="heritage__card fade-in">
+        <div class="heritage__icon">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" width="48" height="48">
+            <path d="M8 36L4 12L16 22L24 8L32 22L44 12L40 36H8Z" stroke="currentColor" stroke-width="1.5"
+              stroke-linejoin="round" />
+            <line x1="8" y1="40" x2="40" y2="40" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="24" cy="28" r="3" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </div>
+        <h3 class="heritage__card-title">Enduring Legacy</h3>
+        <p class="heritage__card-title-ja">受け継がれる遺産</p>
+        <p class="heritage__card-text">
+          1898年の創業以来、AURELIUSは世代を超えて受け継がれ、
+          人生を彩る瞬間の物語を紡いできました。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Newsletter CTA ===== -->
+  <section class="newsletter" id="contact">
+    <div class="newsletter__inner fade-in">
+      <p class="section-eyebrow">Stay Connected</p>
+      <h2 class="section-title">Receive Exclusive Invitations</h2>
+      <p class="section-subtitle-ja">特別なご招待をお届けします</p>
+      <p class="newsletter__text">
+        新しいコレクション、プライベートイベント、
+        そして作品に込められた物語を、いち早くお届けします。
+      </p>
+      <form class="newsletter__form" id="newsletter-form">
+        <input type="email" class="newsletter__input" placeholder="メールアドレスを入力" aria-label="メールアドレス" required>
+        <button type="submit" class="newsletter__button">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <p class="footer__logo">AURELIUS</p>
+        <p class="footer__tagline">Crafted for Eternity — 永遠のために</p>
+        <p class="footer__copyright">&copy; 2025 AURELIUS. All rights reserved.</p>
+      </div>
+
+      <div class="footer__column">
+        <h4 class="footer__heading">Company</h4>
+        <ul class="footer__list">
+          <li><a href="#" class="footer__link">About Us</a></li>
+          <li><a href="#" class="footer__link">Careers</a></li>
+          <li><a href="#" class="footer__link">Press</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__column">
+        <h4 class="footer__heading">Support</h4>
+        <ul class="footer__list">
+          <li><a href="#" class="footer__link">お問い合わせ</a></li>
+          <li><a href="#" class="footer__link">よくあるご質問</a></li>
+          <li><a href="#" class="footer__link">保証について</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__column">
+        <h4 class="footer__heading">Legal</h4>
+        <ul class="footer__list">
+          <li><a href="#" class="footer__link">プライバシーポリシー</a></li>
+          <li><a href="#" class="footer__link">利用規約</a></li>
+          <li><a href="#" class="footer__link">Cookieポリシー</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__bottom-text">Established 1898 &middot; Geneva, Switzerland</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
